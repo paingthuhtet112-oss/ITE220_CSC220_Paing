@@ -1,19 +1,51 @@
+
 <!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
     <title>Student Directory</title>
+
     <style>
-      h1 { color: #1b46c4; }
-      body { font-family: Arial, sans-serif; max-width: 420px; margin: 40px auto; }
-      li { list-style: none; padding: 8px; margin: 6px 0; background: #eeeeee; }
+      body {
+        font-family: Arial, sans-serif;
+        max-width: 420px;
+        margin: 40px auto;
+        padding: 0 15px;
+      }
+
+      h1 {
+        color: #1b46c4;
+      }
+
+      li {
+        list-style: none;
+        padding: 8px;
+        margin: 6px 0;
+        background: #eeeeee;
+      }
+
+      footer {
+        margin-top: 30px;
+        padding-top: 15px;
+        border-top: 1px solid #cccccc;
+        color: #555555;
+      }
     </style>
-    
+
     <script src="app.js" defer></script>
   </head>
+
   <body>
-    <h1>My Student List</h1>
+    <h1>CSC220 Student Directory</h1>
+
     <p>Students enrolled in CSC220 Web Development II.</p>
+
     <ul id="list"></ul>
+
+    <footer>
+      <small>CSC220 Web Development II</small>
+    </footer>
   </body>
 </html>
